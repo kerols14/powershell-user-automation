@@ -1,0 +1,11 @@
+EmployeeId,FirstName,LastName,Department,Title,StartDate
+E1051,Miguel,Garcia,Clinical,Dental Assistant,2027-01-04
+E1052,José,Núñez,Front Desk,Receptionist,2027-01-04
+E1053,Aoife,O'Brien,Billing,Billing Specialist,2027-01-04
+E1054,Hannah,Lee-Wright,IT,Help Desk Technician,2027-01-11
+E1055,Samuel,Okafor,Clinical,Dentist,2027-01-11
+E1056,Grace,,Front Desk,Receptionist,2027-01-11
+E1057,Noah,Bennett,Marketing,Marketing Coordinator,2027-01-11
+E1003,Thomas,Nguyen,Clinical,Dentist,2020-01-06
+E1058,Olivia,Turner,Management,Assistant Office Manager,2027-01-18
+E1055,Samuel,Okafor,Clinical,Dentist,2027-01-11

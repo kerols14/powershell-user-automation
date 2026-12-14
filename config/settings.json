@@ -1,0 +1,36 @@
+{
+  "CompanyName": "Riverbend Dental Group",
+  "EmailDomain": "riverbenddental.example",
+  "UsersOU": "OU=Staff,DC=riverbend,DC=local",
+  "DisabledOU": "OU=Disabled Users,DC=riverbend,DC=local",
+  "DefaultGroups": [
+    "All Staff"
+  ],
+  "DepartmentGroups": {
+    "Front Desk": [
+      "Front Desk",
+      "Scheduling App"
+    ],
+    "Clinical": [
+      "Clinical Staff",
+      "Patient Records"
+    ],
+    "Billing": [
+      "Billing",
+      "Patient Records",
+      "Finance Share"
+    ],
+    "IT": [
+      "IT Staff",
+      "Help Desk Technicians"
+    ],
+    "Management": [
+      "Managers",
+      "Finance Share",
+      "Scheduling App"
+    ]
+  },
+  "TempPasswordLength": 14,
+  "DeleteDisabledAfterDays": 30,
+  "InactiveAfterDays": 90
+}
