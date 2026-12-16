@@ -162,3 +162,5 @@ output/                      logs and reports (created when you run a script, no
 - Microsoft 365 / Entra ID accounts using the Microsoft Graph PowerShell module.
 
 *All people, names and data in this project are made up.*
+
+**Topics:** PowerShell · Active Directory · automation · IT support · sysadmin
